@@ -24,7 +24,7 @@
         "ext-curl": "*",
         "ext-pdo_sqlite": "*",
         "enyo/dropzone": "^6.3",
-        "phpmailer/phpmailer": "^7.1",
+        "phpmailer/phpmailer": "^7.4",
         "sendgrid/sendgrid": "^8.1",
         "twbs/bootstrap": "^5.3",
         "twbs/bootstrap-icons": "^1.13"
